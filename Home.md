@@ -1,18 +1,17 @@
-Welcome to the testgithub wiki!
+# Welcome to the testgithub wiki!
 
-------配置Git的项目级别用户名
+## ------配置Git的项目级别用户名
 
 ### git config user.name wangle
 ### git config user.emall 1669194869@qq.com
 
-------配置Git的系统级别用户名
+## ------配置Git的系统级别用户名
 
 git config --global user.name wangle_sys
 git config --global user.emall 1669194869@qq.com
 
 
-
------Git基本操作
+## -----Git基本操作
 
 git status     //git三个区的状态
 git add a.txt  //将工作区文件提交到git缓存区
