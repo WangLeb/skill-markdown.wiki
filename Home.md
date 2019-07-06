@@ -2,8 +2,8 @@ Welcome to the testgithub wiki!
 
 ------配置Git的项目级别用户名
 
-git config user.name wangle
-git config user.emall 1669194869@qq.com
+### git config user.name wangle
+### git config user.emall 1669194869@qq.com
 
 ------配置Git的系统级别用户名
 
