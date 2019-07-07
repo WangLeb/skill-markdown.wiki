@@ -80,6 +80,25 @@
 
 `git push origin master //将本地仓库上传到远程托管中心（GitHub）`
 
+## ------邀请团队成员
+* gitHub官网项目的Settings
+* 点击collaboration添加协同人员
+* 复制collaboration URL，发送给协同开发人员
+* 邮箱验证
+* 协同人员登录GitHub，在浏览器location输入邀请人的collaboration URL，点击确认就可
+
+## ------clone远程仓库项目
+`git clone "repository url" `
+
+## ------拉取远程仓库的
+
+`git pull origin master //将远程仓库的master分支pull到本地` 
+
+`git pull origin next:master //将远程仓库的next分支pull到本地，与本地master分支整合`
+
+
+
+
 
 
 
