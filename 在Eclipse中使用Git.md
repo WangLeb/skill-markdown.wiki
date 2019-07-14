@@ -6,7 +6,7 @@
 官网ignore地址：https://github.com/github/gitignore/blob/master/Java.gitignore
 
 ## 根目录下的.gitconfig的文件配置
-`[user]
+` [user]
 	name = wangle_sys
 	emall = 1669194869_sys@qq.com
 	email = 1669194879@qq.com
@@ -14,8 +14,7 @@
 	recentrepo = E:/local-register
 
 [core]
-        excludesfile = C:/Users/华为/Java.gitignore
-`
+        excludesfile = C:/Users/华为/Java.gitignore ` 
 ## 根目录下的Java.gitignore的文件配置(参照github官网网站)
 `
 # Compiled class file
